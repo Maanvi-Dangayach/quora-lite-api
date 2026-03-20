@@ -1,70 +1,93 @@
-# GitHub Codespaces ♥️ React
+# Quora-Like Q&A Platform
 
-Welcome to your shiny new Codespace running React! We've got everything fired up and running for you to explore React.
+A full-stack web application built with React and Express.js for asking questions and sharing answers.
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with the what you're seeing right now - where you go from here is up to you!
+## 📋 Features
 
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+- **User Management** - Create and manage user profiles
+- **Questions** - Post and browse questions
+- **Answers** - Submit answers to questions with voting system
+- **API Documentation** - Interactive Swagger UI for testing endpoints
+- **RESTful API** - Complete backend API with CORS support
 
-This project was bootstrapped for you with [Vite](https://vitejs.dev/).
+## 🛠️ Tech Stack
 
-## Available Scripts
+| Component  | Technology |
+|-----------|-----------|
+| Frontend  | React 19 + Vite |
+| Backend   | Express.js |
+| Database  | JSON (lowdb) |
+| Docs      | Swagger/OpenAPI |
 
-In the project directory, you can run:
+## ⚙️ Prerequisites
 
-### `npm start`
+- Node.js 14+ and npm
 
-We've already run this for you in the `Codespaces: server` terminal window below. If you need to stop the server for any reason you can just run `npm start` again to bring it back online.
+## 🚀 Quick Start
 
-Runs the app in the development mode.\
-Open [http://localhost:3000/](http://localhost:3000/) in the built-in Simple Browser (`Cmd/Ctrl + Shift + P > Simple Browser: Show`) to view your running application.
+### 1. Install Dependencies
 
-The page will reload automatically when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm install
+cd backend && npm install && cd ..
+```
 
-### `npm test`
+### 2. Start the Development Server
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm start
+```
 
-### `npm run build`
+This will run:
+- **Frontend**: http://localhost:5173 (React app)
+- **Backend**: http://localhost:3001 (Express server)
+- **API Docs**: http://localhost:3001/api-docs (Swagger UI)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 3. View the App
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Open the frontend URL in your browser to see the application running.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📚 Project Structure
 
-## Learn More
+```
+├── src/                    # React frontend code
+│   ├── App.jsx            # Main React component
+│   ├── api.js             # API calls to backend
+│   └── ...
+├── backend/               # Express backend server
+│   ├── src/
+│   │   ├── app.js         # Express app setup
+│   │   ├── routes/        # API endpoints
+│   │   └── db.js          # Database initialization
+│   └── data/
+│       └── db.json        # JSON database storage
+└── package.json           # Project dependencies
+```
 
-You can learn more in the [Vite documentation](https://vitejs.dev/guide/).
+## 📡 Available API Endpoints
 
-To learn Vitest, a Vite-native testing framework, go to [Vitest documentation](https://vitest.dev/guide/)
+### Users
+- `POST /users` - Create a new user
+- `GET /users` - Get all users
+- `GET /users/:id` - Get user by ID
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Questions
+- `POST /questions` - Post a new question
+- `GET /questions` - Get all questions
+- `GET /questions/:id` - Get question with answers
 
-### Code Splitting
+### Answers
+- `POST /questions/:questionId/answers` - Submit an answer
+- `POST /answers/:id/vote` - Vote on an answer
 
-This section has moved here: [https://sambitsahoo.com/blog/vite-code-splitting-that-works.html](https://sambitsahoo.com/blog/vite-code-splitting-that-works.html)
+For interactive testing, visit: http://localhost:3001/api-docs
 
-### Analyzing the Bundle Size
+## 📝 Available Commands
 
-This section has moved here: [https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer)
+- `npm start` - Run both frontend and backend in development mode
+- `npm run frontend` - Run only the React frontend on port 5173
+- `npm run backend` - Run only the Express backend on port 3001
 
-### Making a Progressive Web App
+## 📧 Support
 
-This section has moved here: [https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf](https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf)
-
-### Advanced Configuration
-
-This section has moved here: [https://vitejs.dev/guide/build.html#advanced-base-options](https://vitejs.dev/guide/build.html#advanced-base-options)
-
-### Deployment
-
-This section has moved here: [https://vitejs.dev/guide/build.html](https://vitejs.dev/guide/build.html)
-
-### Troubleshooting
-
-This section has moved here: [https://vitejs.dev/guide/troubleshooting.html](https://vitejs.dev/guide/troubleshooting.html)
+For questions or issues, please refer to the [Setup Summary](./SETUP_SUMMARY.md) for detailed implementation notes.

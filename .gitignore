@@ -125,3 +125,7 @@ dist
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Database files
+data/db.json
+backend/data/db.json
